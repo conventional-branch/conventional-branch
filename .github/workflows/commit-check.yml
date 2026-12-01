@@ -25,3 +25,4 @@ jobs:
           # named, and the check is still worth seeing in the job summary.
           dry-run: true
           job-summary: true
+          pr-comments: true
