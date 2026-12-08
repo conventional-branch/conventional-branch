@@ -5,7 +5,8 @@ on:
     branches: ["main"]
 
 permissions:
-  contents: write
+  contents: read
+  pull-requests: write # needed for pr-comments
 
 jobs:
   commit-check:
