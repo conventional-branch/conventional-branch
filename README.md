@@ -3,7 +3,7 @@
 [![Conventional Branch](https://conventionalbranch.org/badge.svg)](https://conventionalbranch.org/)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fconventionalbranch.org%2F&up_color=6699CC)](https://conventionalbranch.org/)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![commit-check](https://commit-check.com/badge.svg)](https://commit-check.com)
+[![commit-check](https://commit-check.com/badge.svg)](https://github.com/conventional-branch/conventional-branch/actions/workflows/commit-check.yml)
 
 **A specification for Git branch names that are human-readable, machine-parseable, and automation-friendly.**
 
