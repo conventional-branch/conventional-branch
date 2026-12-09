@@ -33,8 +33,12 @@ Roughly ordered by how widely recognized the organization is, so the list is use
 to skim.
 
 * [gchq/Bailo](https://github.com/gchq/Bailo/blob/main/AGENTS.md): Machine learning lifecycle management, by GCHQ, the UK's intelligence, security and cyber agency.
+* [ministryofjustice/hmpps-electronic-monitoring-data-insights-ui](https://github.com/ministryofjustice/hmpps-electronic-monitoring-data-insights-ui/blob/main/AGENTS.md): Electronic monitoring data insights for probation officers, by the UK Ministry of Justice.
+* [ONSdigital/scalelink](https://github.com/ONSdigital/scalelink/blob/develop/docs/branch_and_deploy_guide.md): Scalelink probabilistic data linkage in Python and PySpark, by the UK Office for National Statistics.
 * [ORNLSlicer/ORNLSlicer](https://github.com/ORNLSlicer/ORNLSlicer/blob/develop/docs/contributing/conventional-branch.md): Toolpath planning and slicing for additive manufacturing, developed at Oak Ridge National Laboratory.
 * [ByteDance-Seed/cryofm](https://github.com/ByteDance-Seed/cryofm/blob/main/CONTRIBUTING.md): Generative foundation model for cryo-EM density maps, by ByteDance Seed.
+* [neondatabase/ui](https://github.com/neondatabase/ui/blob/main/CONTRIBUTING.md): Components, blocks and starter kits for building on Neon, the serverless Postgres platform.
+* [quarkusio/pt.quarkus.io](https://github.com/quarkusio/pt.quarkus.io/blob/main/CONTRIBUTING.md): Brazilian Portuguese translation of the Quarkus website.
 * [bcgov/nr-pies](https://github.com/bcgov/nr-pies/blob/main/branch.helper.mts): Natural Resource Permitting Information Exchange by the Government of British Columbia.
 * [amagovpt/udata-pt](https://github.com/amagovpt/udata-pt/blob/main/CLAUDE.md): Portugal's open data platform, by ARTE, the state agency for technological reform.
 * [Enedis-OSS/tic4eebus](https://github.com/Enedis-OSS/tic4eebus/blob/main/CONTRIBUTING.md): EEBUS OPEV use case by Enedis, France's largest electricity distributor.
