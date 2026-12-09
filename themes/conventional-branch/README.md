@@ -11,8 +11,9 @@ the checker use a monospace (JetBrains Mono). The brand blue is `$color-primary`
 
 - `_default/single.html` renders every language's specification page, current and
   archived: a hero, then the specification beside its outline. On a homepage whose
-  language has `landing: true`, the checker, mission and adoption sections
-  (`partials/home/`) follow it.
+  language has `landing: true`, the adopters strip sits between the hero and the
+  specification, and the checker, mission and adoption sections (`partials/home/`)
+  follow it.
 - `about/single.html` renders the About and Enforce pages: a hero from the page's front
   matter (`heroTitle`, `heroLead`), then the
   Markdown beside its outline.

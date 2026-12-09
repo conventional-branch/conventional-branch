@@ -60,13 +60,12 @@ languages:
       ogLocale: zh_CN
       title: 约定式分支
       description: 一种用于给分支增加人机可读含义的规范
+      landing: true
       actions:
-      - label: 概述
-        url: "#概述"
-      - label: 完整规范
-        url: "#规范"
-      - label: 贡献
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: 阅读规范
+        url: "#spec"
+      - label: 在你的仓库中启用
+        url: /enforce/
   pt-br:
     params:
       weight: 3
@@ -74,13 +73,12 @@ languages:
       ogLocale: pt_BR
       title: Conventional Branch
       description: Uma especificação para dar aos nomes dos branches um significado legível para humanos e máquinas
+      landing: true
       actions:
-      - label: Resumo
-        url: "#resumo"
-      - label: Especificação Completa
-        url: "#especificação"
-      - label: GitHub
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Ler a especificação
+        url: "#spec"
+      - label: Aplique no seu repositório
+        url: /enforce/
   fr:
     params:
       weight: 4
@@ -88,13 +86,12 @@ languages:
       ogLocale: fr_FR
       title: Conventional Branch
       description: Une spécification pour ajouter un sens lisible par l'humain et la machine aux branches
+      landing: true
       actions:
-      - label: Résumé
-        url: "#résumé"
-      - label: Spécification complète
-        url: "#spécification"
-      - label: Contribuer
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Lire la spécification
+        url: "#spec"
+      - label: L’appliquer dans votre dépôt
+        url: /enforce/
   ja:
     params:
       weight: 5
@@ -102,13 +99,12 @@ languages:
       ogLocale: ja_JP
       title: 慣例的ブランチ
       description: ブランチに人間と機械が読める意味を追加する仕様
+      landing: true
       actions:
-      - label: 要約
-        url: "#要約"
-      - label: 完全な仕様
-        url: "#仕様"
-      - label: 貢献
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: 仕様を読む
+        url: "#spec"
+      - label: リポジトリに導入する
+        url: /enforce/
   de:
     params:
       weight: 6
@@ -116,13 +112,12 @@ languages:
       ogLocale: de_DE
       title: Conventional Branch
       description: Eine Spezifikation zur Ergänzung von menschen- und maschinenlesbarer Bedeutung für Branches
+      landing: true
       actions:
-      - label: Zusammenfassung
-        url: "#zusammenfassung"
-      - label: Vollständige Spezifikation
-        url: "#spezifikation"
-      - label: Beitragen
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Spezifikation lesen
+        url: "#spec"
+      - label: Im eigenen Repo durchsetzen
+        url: /enforce/
   ru:
     params:
       weight: 7
@@ -130,13 +125,12 @@ languages:
       ogLocale: ru_RU
       title: Conventional Branch
       description: Спецификация для добавления человеко- и машиночитаемого смысла к веткам
+      landing: true
       actions:
-      - label: Краткое изложение
-        url: "#краткое-изложение"
-      - label: Полная спецификация
-        url: "#спецификация"
-      - label: Внести вклад
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Читать спецификацию
+        url: "#spec"
+      - label: Внедрить в своём репозитории
+        url: /enforce/
   pl:
     params:
       weight: 8
@@ -144,13 +138,12 @@ languages:
       ogLocale: pl_PL
       title: Conventional Branch
       description: Specyfikacja dodawania znaczenia czytelnego dla ludzi i maszyn do gałęzi
+      landing: true
       actions:
-      - label: Podsumowanie
-        url: "#podsumowanie"
-      - label: Pełna specyfikacja
-        url: "#specyfikacja"
-      - label: Wnieś wkład
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Przeczytaj specyfikację
+        url: "#spec"
+      - label: Wdróż w swoim repozytorium
+        url: /enforce/
   zh-hant:
     params:
       weight: 9
@@ -158,13 +151,12 @@ languages:
       ogLocale: zh_TW
       title: 約定式分支
       description: 一種為 Git branch 增添人機可讀含義的規範
+      landing: true
       actions:
-      - label: 概述
-        url: "#概述"
-      - label: 完整規範
-        url: "#規範"
-      - label: 貢獻
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: 閱讀規範
+        url: "#spec"
+      - label: 在你的儲存庫中啟用
+        url: /enforce/
   es:
     params:
       weight: 10
@@ -172,13 +164,12 @@ languages:
       ogLocale: es_ES
       title: Conventional Branch
       description: Una especificación para añadir significado legible por humanos y máquinas a las ramas
+      landing: true
       actions:
-      - label: Resumen
-        url: "#resumen"
-      - label: Especificación completa
-        url: "#especificación"
-      - label: Contribuir
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: Leer la especificación
+        url: "#spec"
+      - label: Aplícalo en tu repositorio
+        url: /enforce/
   th:
     params:
       weight: 11
@@ -186,10 +177,9 @@ languages:
       ogLocale: th_TH
       title: Conventional Branch
       description: ข้อกำหนดสำหรับการเพิ่มความหมายที่ทั้งมนุษย์และเครื่องจักรสามารถอ่านได้ให้กับชื่อ Branch
+      landing: true
       actions:
-      - label: สรุปโดยย่อ
-        url: "#บทสรุป"
-      - label: ข้อกำหนดฉบับเต็ม
-        url: "#ข้อกําหนด"
-      - label: มีส่วนร่วม
-        url: https://github.com/conventional-branch/conventional-branch
+      - label: อ่านข้อกำหนด
+        url: "#spec"
+      - label: บังคับใช้ใน repo ของคุณ
+        url: /enforce/
