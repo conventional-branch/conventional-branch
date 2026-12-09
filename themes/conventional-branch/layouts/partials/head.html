@@ -67,7 +67,9 @@
        from a preview is what keeps preview URLs from competing in the index. */}}
   {{- $base := .Site.Params.canonicalBaseURL -}}
   {{- $canonical := printf "%s%s" $base (strings.TrimPrefix "/" .RelPermalink) -}}
-  {{- $image := printf "%simg/git-flow-welcome.png" $base -}}
+  {{/* The share card: 1200×630 on the hero's blue, so a link preview shows the
+       convention itself on any background, light or dark. */}}
+  {{- $image := printf "%simg/og.png" $base -}}
 
   <title>{{ $title }}</title>
   <meta name="description" content="{{ $description }}"/>
@@ -87,6 +89,7 @@
   <meta name="twitter:title" content="{{ $title }}">
   <meta name="twitter:description" content="{{ $description }}">
   <meta name="twitter:image" content="{{ $image }}">
+  <meta name="twitter:image:alt" content="Conventional Branch: feature/add-login-page, a type and a description">
 
   <!-- Open Graph data -->
   <meta property="og:title" content="{{ $title }}"/>
@@ -95,6 +98,9 @@
   <meta property="og:description" content="{{ $description }}"/>
   <meta property="og:site_name" content="{{ .Param "Title" }}"/>
   <meta property="og:image" content="{{ $image }}"/>
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+  <meta property="og:image:alt" content="Conventional Branch: feature/add-login-page, a type and a description"/>
   {{/* Open Graph wants language_TERRITORY with an underscore, which is not the hyphenated
        BCP-47 tag hreflang and the lang attribute take, so the territory is named per
        language in config.yaml rather than derived from the language key. */}}
