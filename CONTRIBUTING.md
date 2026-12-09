@@ -21,7 +21,7 @@ We'd love your help to suggest improvements to the specification, fixing typos, 
 1. Ensure all files have the appropriate front matter fields required (see other language files as an example).
 1. Add the language to the `languages` section of `./config.yaml` (see the existing entries as an example).
 1. If your strings touch the tooling section, add the corresponding translations in `./data/tooling.yaml`.
-1. The site's own words — navigation, the specification's sidebar, the footer, the homepage's checker, mission and adoption sections — are in `./i18n/en.yaml`. Copy it to `./i18n/[lang].yaml` and translate every value, keeping the keys and anything in `{{ }}` or `{type}` as is; the Enforce and About strings can stay out, since those pages are in English only. Then set `landing: true` for the language in `./config.yaml`, so the homepage sections appear and no page mixes two languages.
+1. The site's own words — navigation, the specification's sidebar, the footer, the homepage's checker, mission and adoption sections — are in `./i18n/en.yaml`. Copy it to `./i18n/[lang].yaml` and translate every value, keeping the keys and anything in `{{ }}` or `{type}` as is; the Enforce and About strings can stay out, since those pages are in English only. Then, in the language's entry in `./config.yaml`, translate `title`, `description` and the two hero button labels under `actions`, and set `landing: true`, so the homepage sections appear and no page mixes two languages.
 
 ### Registering a new AI agent prefix
 
