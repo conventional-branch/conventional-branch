@@ -20,6 +20,7 @@ The version number tracks the specification itself; site and tooling changes are
 - **Adoption badge** (2026-08): [`/badge.svg`](https://conventionalbranch.org/badge.svg), self-hosted, always showing the current version.
 - **commit-check on the enforcement page** (2026-09): pre-commit, GitHub Action and `commit-check.toml` configuration, with the type and trunk lists held to `spec.json` by the conformance check. The repository now runs commit-check on its own pull requests.
 - **Redesigned website** (2026-09): a homepage that states what the specification is for and what it holds to, with a branch-name checker driven by `spec.json`; the specification with its outline beside it; and redesigned Enforce and About pages, adding a diagram of the two enforcement layers and the project's history.
+- **Website in every language** (2026-12): the navigation, sidebar, footer and homepage sections are translated into all eleven languages, the adopters sit right under the hero, and link previews show a proper share card.
 
 ### Clarified
 - **Dots** (2026-10): the basic rules now say what the grammar has always allowed — dots in any description, not only on release branches — with `chore/upgrade-node-v20.11` added to the examples and fixtures. No branch name changes validity.
