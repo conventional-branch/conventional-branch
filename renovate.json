@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Keeps the theme's npm packages, the SHA-pinned GitHub Actions and the commit-check pre-commit examples in the docs current, once a month.",
+  "description": "Keeps the theme's npm packages, the SHA-pinned GitHub Actions and the commit-check pre-commit examples in the docs current, once a week (Mondays, UTC).",
   "enabledManagers": ["npm", "github-actions", "custom.regex"],
   "customManagers": [
     {
@@ -16,6 +16,6 @@
     { "matchManagers": ["github-actions"], "groupName": "github-action-deps", "labels": ["dependencies", "github_actions"] },
     { "matchManagers": ["custom.regex"], "labels": ["dependencies", "pre-commit"] }
   ],
-  "schedule": ["* * 1 * *"],
+  "schedule": ["* * * * 1"],
   "dependencyDashboard": false
 }
