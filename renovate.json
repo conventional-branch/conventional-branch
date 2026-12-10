@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Only keeps the commit-check pre-commit examples in the docs current. Dependabot (.github/dependabot.yml) handles npm and GitHub Actions; it cannot edit Markdown.",
-  "enabledManagers": ["custom.regex"],
+  "description": "Keeps the theme's npm packages, the SHA-pinned GitHub Actions and the commit-check pre-commit examples in the docs current, once a month.",
+  "enabledManagers": ["npm", "github-actions", "custom.regex"],
   "customManagers": [
     {
       "customType": "regex",
@@ -11,7 +11,11 @@
       "datasourceTemplate": "github-tags"
     }
   ],
-  "schedule": ["* * 1 1,4,7,10 *"],
-  "dependencyDashboard": false,
-  "labels": ["dependencies", "pre-commit"]
+  "packageRules": [
+    { "matchManagers": ["npm"], "groupName": "npm-deps", "labels": ["dependencies", "javascript"] },
+    { "matchManagers": ["github-actions"], "groupName": "github-action-deps", "labels": ["dependencies", "github_actions"] },
+    { "matchManagers": ["custom.regex"], "labels": ["dependencies", "pre-commit"] }
+  ],
+  "schedule": ["* * 1 * *"],
+  "dependencyDashboard": false
 }
