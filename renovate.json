@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Only keeps the commit-check pre-commit examples in the docs current. Dependabot (.github/dependabot.yml) handles npm and GitHub Actions; it cannot edit Markdown.",
+  "enabledManagers": ["custom.regex"],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "managerFilePatterns": ["/^content/enforce/index\\.md$/", "/^skills/conventional-branch/SKILL\\.md$/"],
+      "matchStrings": ["repo: https://github\\.com/commit-check/commit-check\\s+rev: (?<currentValue>v\\d+\\.\\d+\\.\\d+)"],
+      "depNameTemplate": "commit-check/commit-check",
+      "datasourceTemplate": "github-tags"
+    }
+  ],
+  "schedule": ["* * 1 1,4,7,10 *"],
+  "dependencyDashboard": false,
+  "labels": ["dependencies", "pre-commit"]
+}
