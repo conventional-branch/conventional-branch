@@ -2,9 +2,9 @@
 # .github/workflows/commit-check.yml. The lists are the ones published at
 # https://conventionalbranch.org/enforce/#commit-check — the specification's
 # types with their aliases, and its trunk branches — held to spec.json by
-# tests/conformance.py. The one addition is dependabot/: the specification
-# allows documented custom types, and Dependabot names the branches it opens
-# here dependabot/<ecosystem>/<group>.
+# tests/conformance.py. The additions are dependabot/ and renovate/: the
+# specification allows documented custom types, and the two bots name the
+# branches they open here dependabot/<ecosystem>/<group> and renovate/<dep>.
 
 [branch]
 conventional_branch = true
@@ -15,6 +15,6 @@ allow_branch_types = [
   "release",
   "chore",
   "ai", "claude", "codex", "copilot", "cursor",
-  "dependabot",
+  "dependabot", "renovate",
 ]
 allow_branch_names = ["main", "master", "develop"]

@@ -520,8 +520,8 @@ def check_commit_check_config(spec):
     The repository's own commit-check.toml, which the pull request workflow
     reads, is held to the same lists, except that it may carry more: the
     specification allows documented custom types, and this repository's
-    automation names its branches dependabot/…, which the specification does
-    not and should not register."""
+    automation names its branches dependabot/… and renovate/…, which the
+    specification does not and should not register."""
     expected = {
         "allow_branch_types": {t["type"] for t in spec["types"]}
         | {a for t in spec["types"] for a in t.get("aliases", [])},
