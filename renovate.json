@@ -16,6 +16,7 @@
     { "matchManagers": ["github-actions"], "groupName": "github-action-deps", "labels": ["dependencies", "github_actions"] },
     { "matchManagers": ["custom.regex"], "labels": ["dependencies", "pre-commit"] }
   ],
+  "separateMajorMinor": false,
   "schedule": ["* * * * 1"],
   "dependencyDashboard": false
 }
