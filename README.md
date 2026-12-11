@@ -1,9 +1,9 @@
 # The Conventional Branch Specification
 
 [![Conventional Branch](https://conventionalbranch.org/badge.svg)](https://conventionalbranch.org/)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fconventionalbranch.org%2F&up_color=6699CC)](https://conventionalbranch.org/)
-[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
-[![commit-check](https://commit-check.com/badge.svg)](https://github.com/conventional-branch/conventional-branch/actions/workflows/commit-check.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fconventionalbranch.org%2F&up_color=6699CC&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAxNiAxNicgZmlsbD0nbm9uZScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzEuNCc%2BPGNpcmNsZSBjeD0nOCcgY3k9JzgnIHI9JzYuNScvPjxlbGxpcHNlIGN4PSc4JyBjeT0nOCcgcng9JzIuOCcgcnk9JzYuNScvPjxwYXRoIGQ9J00xLjUgOGgxMycvPjwvc3ZnPg%3D%3D)](https://conventionalbranch.org/)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-6699CC?logo=creativecommons&logoColor=white)](https://creativecommons.org/licenses/by/4.0/)
+[![commit-check](https://img.shields.io/badge/commit--check-enabled-6699CC?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA2NCA2NCc%2BPHBhdGggZD0nTTIxIDM0TDMwIDQzTDQ3IDIyJyBmaWxsPSdub25lJyBzdHJva2U9JyNmZmYnIHN0cm9rZS13aWR0aD0nOCcgc3Ryb2tlLWxpbmVjYXA9J3JvdW5kJyBzdHJva2UtbGluZWpvaW49J3JvdW5kJy8%2BPGNpcmNsZSBjeD0nMjEnIGN5PSczNCcgcj0nNycgZmlsbD0nIzU1NScgc3Ryb2tlPScjZmZmJyBzdHJva2Utd2lkdGg9JzUnLz48L3N2Zz4%3D)](https://github.com/conventional-branch/conventional-branch/actions/workflows/commit-check.yml)
 
 **A specification for Git branch names that are human-readable, machine-parseable, and automation-friendly.**
 
