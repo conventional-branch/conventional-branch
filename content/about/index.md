@@ -36,10 +36,14 @@ to skim.
 * [ministryofjustice/hmpps-electronic-monitoring-data-insights-ui](https://github.com/ministryofjustice/hmpps-electronic-monitoring-data-insights-ui/blob/main/AGENTS.md): Electronic monitoring data insights for probation officers, by the UK Ministry of Justice.
 * [ONSdigital/scalelink](https://github.com/ONSdigital/scalelink/blob/develop/docs/branch_and_deploy_guide.md): Scalelink probabilistic data linkage in Python and PySpark, by the UK Office for National Statistics.
 * [ORNLSlicer/ORNLSlicer](https://github.com/ORNLSlicer/ORNLSlicer/blob/develop/docs/contributing/conventional-branch.md): Toolpath planning and slicing for additive manufacturing, developed at Oak Ridge National Laboratory.
+* [cadet/CADET-RDM](https://github.com/cadet/CADET-RDM/blob/main/CONTRIBUTING.md): Research data management for computer simulations, developed at Forschungszentrum Jülich.
 * [ByteDance-Seed/cryofm](https://github.com/ByteDance-Seed/cryofm/blob/main/CONTRIBUTING.md): Generative foundation model for cryo-EM density maps, by ByteDance Seed.
 * [neondatabase/ui](https://github.com/neondatabase/ui/blob/main/CONTRIBUTING.md): Components, blocks and starter kits for building on Neon, the serverless Postgres platform.
 * [quarkusio/pt.quarkus.io](https://github.com/quarkusio/pt.quarkus.io/blob/main/CONTRIBUTING.md): Brazilian Portuguese translation of the Quarkus website.
+* [ror-community/ror-site](https://github.com/ror-community/ror-site/blob/master/README.md): Website of ROR, the Research Organization Registry of persistent identifiers for research organizations.
+* [RSE-Sheffield/SORT](https://github.com/RSE-Sheffield/SORT/blob/main/CONTRIBUTING.md): Self-Assessment of Organisational Readiness Tool for nursing research, by the University of Sheffield's Research Software Engineering team.
 * [bcgov/nr-pies](https://github.com/bcgov/nr-pies/blob/main/branch.helper.mts): Natural Resource Permitting Information Exchange by the Government of British Columbia.
+* [incubateur-ademe/territoires-en-transitions](https://github.com/incubateur-ademe/territoires-en-transitions/blob/main/README.md): Territoires en Transitions, a platform helping local authorities with their ecological transition, by ADEME, France's ecological transition agency, with beta.gouv.fr.
 * [amagovpt/udata-pt](https://github.com/amagovpt/udata-pt/blob/main/CLAUDE.md): Portugal's open data platform, by ARTE, the state agency for technological reform.
 * [Enedis-OSS/tic4eebus](https://github.com/Enedis-OSS/tic4eebus/blob/main/CONTRIBUTING.md): EEBUS OPEV use case by Enedis, France's largest electricity distributor.
 * [ansible/metrics-utility](https://github.com/ansible/metrics-utility/blob/devel/docs/CONTRIBUTING.md): Standalone utility for github.com/ansible/awx.
