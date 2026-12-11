@@ -4,10 +4,11 @@
   "public_key": "pk_u528XdcFFnB13gFlEqEJc",
   "projectTitle": "Conventional Branch",
   "description": "A Git branch naming convention: feature/, bugfix/, hotfix/, release/ and chore/ prefixes, AI agent source prefixes, a formal grammar, and a regex to enforce it on GitHub, GitLab and Bitbucket.",
-  "folders": ["content", "skills"],
+  "folders": ["content", "skills", "static"],
   "excludeFolders": ["content/v1.0.0", "content/about"],
   "excludeFiles": [
     "README.md",
+    "robots.txt",
     "_index.de.md",
     "_index.es.md",
     "_index.fr.md",
