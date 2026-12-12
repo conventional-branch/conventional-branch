@@ -11,6 +11,7 @@ intro:
     pl: "Użyj tych narzędzi, aby wdrożyć i egzekwować Conventional Branch w swoim projekcie:"
     es: "Use estas herramientas para adoptar y aplicar Conventional Branch en su proyecto:"
     th: "ใช้เครื่องมือเหล่านี้เพื่อปรับใช้และบังคับใช้ Conventional Branch ในโปรเจกต์ของคุณ:"
+    ar: "استخدم هذه الأدوات لتبنّي Conventional Branch وتطبيقها في مشروعك:"
   full:
     en: "Conventional Branch can be adopted with local checks, CI validation, and agent skills:"
 install:
@@ -26,6 +27,7 @@ install:
     pl: "Zainstaluj skill poleceniem:"
     es: "Instale la skill con:"
     th: "ติดตั้ง skill ด้วยคำสั่ง:"
+    ar: "ثبّت المهارة بالأمر:"
   command: "npx skills add conventional-branch/conventional-branch --skill conventional-branch"
 items:
   - name: commit-check
@@ -42,6 +44,7 @@ items:
       pl: Lokalnie sprawdza nazwy gałęzi, komunikaty commitów i powiązane metadane Git.
       es: Comprueba localmente los nombres de ramas, mensajes de commit y metadatos Git relacionados.
       th: ตรวจสอบชื่อ branch, ข้อความ commit และ metadata ที่เกี่ยวข้องของ Git ในเครื่อง
+      ar: تفحص أسماء الفروع ورسائل الإيداع وبيانات Git الوصفية المتعلقة بها محليًا.
     description:
       en: Checks branch names against the specification's type prefixes by default, as a pre-commit hook or on the command line, and commit messages against Conventional Commits. A `commit-check.toml` narrows the types to exactly the specification's.
   - name: commit-check-action
@@ -58,6 +61,7 @@ items:
       pl: Automatycznie weryfikuje nazwy galezi w GitHub Actions.
       es: Valida automaticamente los nombres de ramas en GitHub Actions.
       th: ตรวจสอบชื่อ branch โดยอัตโนมัติใน GitHub Actions
+      ar: تتحقق من أسماء الفروع تلقائيًا في GitHub Actions.
     description:
       en: The same check as a GitHub Action, with the failure reported as a job summary and, optionally, as a pull request comment.
   - name: Conventional Branch Skill
@@ -74,5 +78,6 @@ items:
       pl: Uczy asystentów programistycznych AI tworzenia poprawnych nazw Conventional Branch.
       es: Enseña a los asistentes de programación con IA a crear nombres válidos de Conventional Branch.
       th: สอนผู้ช่วยเขียนโค้ด AI ให้สร้างชื่อ branch แบบ Conventional Branch ที่ถูกต้อง
+      ar: تعلّم مساعدي البرمجة بالذكاء الاصطناعي كيف ينشئون أسماء فروع صالحة وفق Conventional Branch.
     description:
       en: Agent skill for AI coding assistants.

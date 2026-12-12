@@ -35,7 +35,7 @@ python3 tests/conformance.py
 2. **Docs table** — the valid/invalid examples table on every language's
    specification page agrees with the regex, and each translation offers the
    same examples English does, so the documentation validates itself in all
-   eleven languages. Archived versions under `content/v1.0.0/` are excluded:
+   twelve languages. Archived versions under `content/v1.0.0/` are excluded:
    they preserve a narrower grammar on purpose.
 3. **Consistency** — the regex accepts every declared type/alias and trunk
    branch, and every AI agent prefix in `data/agents.yaml` is a declared type

@@ -48,7 +48,7 @@
 
        Archived specifications carry a `version` param and fold it into their title, so
        every language's copy of an old version is distinguishable from the current one it
-       would otherwise share a title with. One rule covers all eleven translations, and
+       would otherwise share a title with. One rule covers all twelve translations, and
        covers whatever version is archived next without needing to be touched. */}}
   {{- $title := .Param "seoTitle" | default (.Param "Title") -}}
   {{- with .Param "version" -}}
@@ -75,7 +75,7 @@
   <meta name="description" content="{{ $description }}"/>
   <link rel="canonical" href="{{ $canonical }}"/>
 
-  {{/* Eleven translations of one specification. Without these the only thing telling them
+  {{/* Twelve translations of one specification. Without these the only thing telling them
        apart is the prose, and the wrong language can be served — or they can be read as
        duplicates of each other. Each set is self-referential, as hreflang requires. */}}
   {{- if .IsTranslated }}
