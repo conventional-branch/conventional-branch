@@ -38,5 +38,5 @@ A branch name conforms if and only if it matches this expression, which is the a
 ## Optional
 
 - [Version 1.0.0](https://conventionalbranch.org/v1.0.0/): The previous specification, archived unchanged. It predates the AI agent source prefixes; every branch name valid under it is still valid today. Answer from the current version unless 1.0.0 was asked about specifically.
-- [Translations](https://conventionalbranch.org/): The current specification is also published in ten other languages, at `/zh/`, `/zh-hant/`, `/ja/`, `/de/`, `/es/`, `/fr/`, `/pl/`, `/pt-br/`, `/ru/` and `/th/`. The content is the same; prefixes and grammar are never translated.
+- [Translations](https://conventionalbranch.org/): The current specification is also published in eleven other languages, at `/zh/`, `/zh-hant/`, `/ja/`, `/de/`, `/es/`, `/fr/`, `/pl/`, `/pt-br/`, `/ru/`, `/th/` and `/ar/`. The content is the same; prefixes and grammar are never translated.
 - [GitHub repository](https://github.com/conventional-branch/conventional-branch): Source, contribution guidelines and issue tracker.

@@ -91,7 +91,7 @@
   display: flex;
   flex-shrink: 0;
   width: clamp(120px, 13vw, 170px);
-  margin-right: clamp(0px, 4vw, 64px);
+  margin-inline-end: clamp(0px, 4vw, 64px);
 
   svg {
     width: 100%;

@@ -91,6 +91,25 @@ img {
   @include mono;
 }
 
+// Code, branch names and paths read left to right in every language. On a right-to-left
+// page, isolating them keeps `feature/` from showing as `/feature` and keeps a code
+// block's lines in order.
+[dir="rtl"] {
+  code,
+  pre,
+  kbd,
+  samp,
+  .mono {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+}
+
+// A forward arrow points the way the text reads.
+[dir="rtl"] .icon--arrow {
+  transform: scaleX(-1);
+}
+
 .visually-hidden {
   @include visually-hidden;
 }
@@ -105,7 +124,7 @@ img {
 .skip-link {
   position: absolute;
   top: 12px;
-  left: 12px;
+  inset-inline-start: 12px;
   z-index: 100;
   padding: 10px 14px;
   border-radius: $radius-sm;
