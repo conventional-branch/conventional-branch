@@ -183,3 +183,17 @@ languages:
         url: "#spec"
       - label: บังคับใช้ใน repo ของคุณ
         url: /enforce/
+  ar:
+    languageDirection: rtl
+    params:
+      weight: 12
+      languageName: العربية
+      ogLocale: ar_AR
+      title: Conventional Branch
+      description: مواصفة لإضفاء معنى يقرؤه البشر والآلات على أسماء الفروع
+      landing: true
+      actions:
+      - label: اقرأ المواصفة
+        url: "#spec"
+      - label: طبّقها في مستودعك
+        url: /enforce/

@@ -63,7 +63,7 @@
   ul,
   ol {
     margin: 0 0 1em;
-    padding-left: 2em;
+    padding-inline-start: 2em;
   }
 
   li {
@@ -83,7 +83,7 @@
   blockquote {
     margin: 0 0 1em;
     padding: 0 1em;
-    border-left: 4px solid $rule-strong;
+    border-inline-start: 4px solid $rule-strong;
     color: $ink-3;
 
     p:last-child {
@@ -138,7 +138,7 @@
   td {
     padding: 8px 14px;
     border: 1px solid $rule;
-    text-align: left;
+    text-align: start;
     vertical-align: top;
   }
 
@@ -157,7 +157,7 @@
 
   // AnchorJS's link beside a heading, for citing a section.
   .anchorjs-link {
-    margin-left: 0.3em;
+    margin-inline-start: 0.3em;
     color: $ink-3;
     font-family: $font-mono;
     font-size: 0.7em;

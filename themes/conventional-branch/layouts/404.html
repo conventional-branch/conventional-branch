@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang }}">
+<html lang="{{ .Site.Language.Lang }}" dir="{{ .Site.Language.LanguageDirection | default "ltr" }}">
 {{- partial "head.html" . }}
 <body class="page-404" data-copy-label="{{ i18n "copy" }}" data-copied-label="{{ i18n "copied" }}">
 <a class="skip-link" href="#main">{{ i18n "skip_to_content" }}</a>

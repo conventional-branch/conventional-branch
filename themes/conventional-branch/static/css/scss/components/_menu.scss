@@ -53,7 +53,7 @@
 .menu__panel {
   position: absolute;
   top: calc(100% + 8px);
-  right: 0;
+  inset-inline-end: 0;
   z-index: 30;
   min-width: 220px;
   max-height: min(70vh, 520px);
@@ -143,6 +143,10 @@
     &.is-current {
       text-decoration: none;
       box-shadow: inset 3px 0 0 $color-primary;
+
+      [dir="rtl"] & {
+        box-shadow: inset -3px 0 0 $color-primary;
+      }
     }
   }
 }

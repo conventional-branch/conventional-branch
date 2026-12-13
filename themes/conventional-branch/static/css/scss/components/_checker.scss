@@ -35,7 +35,7 @@
 }
 
 .checker__examples-label {
-  margin-right: 6px;
+  margin-inline-end: 6px;
   color: $on-ink-3;
   font-size: 13px;
 }
@@ -58,9 +58,11 @@
 }
 
 // Everything in the stage shares one font size, so the brackets under the name can be
-// measured in `ch` — in a monospace face, one character each.
+// measured in `ch` — in a monospace face, one character each. A branch name reads left
+// to right in every language, so the stage does too, even on a right-to-left page.
 .checker__stage {
   --fs: clamp(26px, 5.2vw, 72px);
+  direction: ltr;
   margin-top: 26px;
   font-family: $font-mono;
   font-size: var(--fs);
@@ -240,7 +242,7 @@
   font-family: $font-sans;
   font-size: 15px;
   font-weight: 600;
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 
   .mono {

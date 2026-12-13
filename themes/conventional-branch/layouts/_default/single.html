@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.Language.Lang }}">
+<html lang="{{ .Site.Language.Lang }}" dir="{{ .Site.Language.LanguageDirection | default "ltr" }}">
 {{- partial "head.html" . -}}
 {{- /* Every language's specification page, current and archived. On a homepage whose
        language has the landing copy, the adopters strip sits right under the hero, where

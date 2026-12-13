@@ -9,6 +9,7 @@
   "excludeFiles": [
     "README.md",
     "robots.txt",
+    "_index.ar.md",
     "_index.de.md",
     "_index.es.md",
     "_index.fr.md",

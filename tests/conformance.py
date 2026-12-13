@@ -9,7 +9,7 @@ apart silently:
   2. Docs table  — the valid/invalid examples table on every language's
                    specification page agrees with the spec regex, and the
                    translations offer the same examples English does (the docs
-                   validate themselves, in all eleven languages).
+                   validate themselves, in all twelve languages).
   3. Consistency — the regex accepts every declared type/alias and trunk
                    branch, and every AI agent prefix in data/agents.yaml is a
                    declared type (no registry/spec drift).

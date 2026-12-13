@@ -47,6 +47,7 @@ The version number tracks the specification itself; site and tooling changes are
 - **Traditional Chinese** (2026-02)
 - **Spanish** (2026-03)
 - **Thai** (2026-05)
+- **Arabic** (2026-12), right to left
 
 ### Changed
 - Naming rules combined and revised for clarity (2025-03).
