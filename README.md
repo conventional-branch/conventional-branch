@@ -156,8 +156,6 @@ No contribution is too small. Thank you for helping improve Conventional Branch!
 
 [![Contributors](https://contrib.rocks/image?repo=conventional-branch/conventional-branch)](https://github.com/conventional-branch/conventional-branch/graphs/contributors)
 
-## 📄 License and Attribution
+## 📄 License
 
-Conventional Branch is licensed under [CC BY 4.0](LICENSE).
-
-The specification was derived from [Conventional Commits](https://www.conventionalcommits.org), which is licensed under the same terms. It applies the same idea — human- and machine-readable structure in Git metadata — to branch names rather than commit messages, and the two specifications are designed to be used together. See [NOTICE](NOTICE) for the full attribution, and the [FAQ](https://conventionalbranch.org/#how-does-conventional-branch-relate-to-conventional-commits) for how they relate.
+[CC BY 4.0](LICENSE). Inspired by [Conventional Commits](https://www.conventionalcommits.org).
