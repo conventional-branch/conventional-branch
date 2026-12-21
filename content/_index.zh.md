@@ -196,6 +196,16 @@ AI 编码智能体（GitHub Copilot、Cursor、Claude Code、OpenAI Codex 等）
 
 `ai/` 通用前缀适用于没有专用前缀的 AI 智能体，或者适用于倾向于使用供应商无关标识符的团队。这是 **v1.1.0** 发布的关键新特性 —— 版本间变更的完整摘要请参见上一条常见问题。
 
+### AI 智能体把分支命名为 `claude/…` 或 `codex/…`，怎样让它改用 `feature/…`？
+
+在 `AGENTS.md` 或 `CLAUDE.md` 里加一行：
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+```
+
+在你本机运行的智能体会照做。托管型智能体（Copilot、Cursor Cloud Agents、云端 Codex）在读到这个文件之前就已建好分支，请在它们的设置里修改前缀（如果有这个设置）。完整片段见[启用页面](/enforce/#ai-coding-agents)。
+
 ### 如何处理 `develop` 或 `staging` 等长期存在的分支？
 
 长期存在的集成或环境分支（如 `develop`，以及某些项目约定使用的 `staging`、`production` 等）通常被视为主干分支，不需要前缀，并应在整个项目中保持一致的命名。需要注意的是，在上文给出的 ABNF 语法中，`trunk-branch` 形式规则只包含 `main` / `master` / `develop`；`staging`、`production` 等仅作为各团队可选的长期分支示例，不属于该形式语法的一部分，语法校验工具可按需要在此基础上扩展支持。

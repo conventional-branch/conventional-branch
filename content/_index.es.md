@@ -197,6 +197,16 @@ Los agentes de codificación de IA (GitHub Copilot, Cursor, Claude Code, OpenAI 
 
 El prefijo genérico `ai/` está disponible para cualquier agente de IA que no tenga un prefijo dedicado, o para equipos que prefieran un identificador neutro respecto al proveedor. Esta es la nueva característica clave lanzada en **v1.1.0** — para un resumen completo de los cambios entre versiones, consulte la entrada de preguntas frecuentes anterior.
 
+### Mi agente de IA nombra las ramas `claude/…` o `codex/…`. ¿Cómo consigo `feature/…`?
+
+Añada una línea a `AGENTS.md` o `CLAUDE.md`:
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+```
+
+Los agentes que se ejecutan en su máquina la siguen. Los agentes alojados (Copilot, Cursor Cloud Agents, Codex en la nube) crean la rama antes de leer el archivo; cambie el prefijo en su configuración si la ofrecen. El fragmento completo está en la [página de aplicación](/enforce/#ai-coding-agents).
+
 ### ¿Cómo debo manejar ramas de larga duración como `develop` o `staging`?
 
 Dentro de la gramática anterior, las ramas de tronco válidas son únicamente las definidas allí (por ejemplo, `main`/`master`/`develop`) y no requieren prefijo. Algunos equipos además utilizan ramas de integración o de entorno de larga duración (como `staging` o `production`); estas son una convención opcional de cada equipo y pueden no estar cubiertas por la gramática básica ni ser reconocidas por todas las herramientas, por lo que deben documentarse y configurarse explícitamente si se desea que las validen.
