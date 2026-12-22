@@ -199,7 +199,7 @@ AI コーディングエージェント（GitHub Copilot、Cursor、Claude Code�
 
 ### AI エージェントがブランチを `claude/…` や `codex/…` と命名します。`feature/…` にするには？
 
-`AGENTS.md` または `CLAUDE.md` に 1 行追加します：
+`AGENTS.md` に 1 行追加します。リポジトリに `CLAUDE.md` もある場合は、そちらにも追加してください：
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

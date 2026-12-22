@@ -397,7 +397,7 @@ This includes branches you create on your own: pick the type from the work,
 not from your agent name (`claude/`, `codex/`, `copilot/`, `cursor/`).
 ```
 
-To have branches record which agent wrote them instead, replace that last line with
+To have branches record which agent wrote them instead, replace that last sentence with
 "Prefix branches you create on your own with your agent name, or `ai/`."
 
 Hosted agents name the branch before they read this file, so it cannot change their

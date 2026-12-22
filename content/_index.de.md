@@ -199,7 +199,7 @@ Der generische `ai/`-Präfix steht für jeden KI-Agenten ohne dedizierten Präfi
 
 ### Mein KI-Agent nennt Branches `claude/…` oder `codex/…`. Wie bekomme ich stattdessen `feature/…`?
 
-Fügen Sie `AGENTS.md` oder `CLAUDE.md` eine Zeile hinzu:
+Fügen Sie `AGENTS.md` eine Zeile hinzu, und auch `CLAUDE.md`, falls Ihr Repository eine solche Datei enthält:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

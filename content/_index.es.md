@@ -199,7 +199,7 @@ El prefijo genérico `ai/` está disponible para cualquier agente de IA que no t
 
 ### Mi agente de IA nombra las ramas `claude/…` o `codex/…`. ¿Cómo consigo `feature/…`?
 
-Añada una línea a `AGENTS.md` o `CLAUDE.md`:
+Añada una línea a `AGENTS.md`, y también a `CLAUDE.md` si su repositorio lo tiene:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

@@ -199,7 +199,7 @@ O prefixo genérico `ai/` está disponível para qualquer agente de IA sem um pr
 
 ### Meu agente de IA nomeia branches como `claude/…` ou `codex/…`. Como uso `feature/…`?
 
-Adicione uma linha ao `AGENTS.md` ou `CLAUDE.md`:
+Adicione uma linha ao `AGENTS.md` e também ao `CLAUDE.md`, se o seu repositório tiver um:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

@@ -199,7 +199,7 @@ v1.1.0 добавляет **Префиксы источника ИИ-агент�
 
 ### Мой ИИ-агент называет ветки `claude/…` или `codex/…`. Как получить `feature/…`?
 
-Добавьте одну строку в `AGENTS.md` или `CLAUDE.md`:
+Добавьте одну строку в `AGENTS.md`, а также в `CLAUDE.md`, если он есть в вашем репозитории:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

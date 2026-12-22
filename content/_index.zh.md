@@ -198,7 +198,7 @@ AI 编码智能体（GitHub Copilot、Cursor、Claude Code、OpenAI Codex 等）
 
 ### AI 智能体把分支命名为 `claude/…` 或 `codex/…`，怎样让它改用 `feature/…`？
 
-在 `AGENTS.md` 或 `CLAUDE.md` 里加一行：
+在 `AGENTS.md` 里加一行；如果仓库里也有 `CLAUDE.md`，同样加上这一行：
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

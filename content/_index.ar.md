@@ -198,7 +198,7 @@ DIGIT           = %x30-39   ; 0-9
 
 ### وكيل الذكاء الاصطناعي يسمّي الفروع `claude/…` أو `codex/…`. كيف أجعله يستخدم `feature/…`؟
 
-أضف سطرًا واحدًا إلى `AGENTS.md` أو `CLAUDE.md`:
+أضف سطرًا واحدًا إلى `AGENTS.md`، وإلى `CLAUDE.md` أيضًا إن كان موجودًا في مستودعك:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

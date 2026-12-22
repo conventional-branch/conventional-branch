@@ -196,7 +196,7 @@ v1.1.0 เพิ่ม **คำนำหน้าแหล่งที่มา�
 
 ### AI agent ของฉันตั้งชื่อ Branch เป็น `claude/…` หรือ `codex/…` จะให้ใช้ `feature/…` แทนได้อย่างไร?
 
-เพิ่มหนึ่งบรรทัดใน `AGENTS.md` หรือ `CLAUDE.md`:
+เพิ่มหนึ่งบรรทัดใน `AGENTS.md` และใน `CLAUDE.md` ด้วยหาก repository ของคุณมีไฟล์นี้:
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.

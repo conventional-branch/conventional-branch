@@ -199,7 +199,7 @@ Le préfixe générique `ai/` est disponible pour tout agent IA sans préfixe d�
 
 ### Mon agent IA nomme les branches `claude/…` ou `codex/…`. Comment obtenir `feature/…` à la place ?
 
-Ajoutez une ligne à `AGENTS.md` ou `CLAUDE.md` :
+Ajoutez une ligne à `AGENTS.md`, ainsi qu'à `CLAUDE.md` si votre dépôt en contient un :
 
 ```markdown
 Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
