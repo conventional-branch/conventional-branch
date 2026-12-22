@@ -4,6 +4,7 @@ import { initChecker } from './modules/checker';
 import { enhanceExamples } from './modules/examples';
 import { initCopy } from './modules/copy';
 import { initToc } from './modules/toc';
+import { initFaq } from './modules/faq';
 
 function start() {
   initMenus();
@@ -16,6 +17,7 @@ function start() {
   anchors.add('.markdown-body h2:not(.spec__title), .markdown-body h3');
 
   initToc();
+  initFaq();
 }
 
 if (document.readyState === 'loading') {

@@ -7,6 +7,15 @@
 {{- /* The page has one h1, the hero's, so the specification's own title is demoted to
        head its section. Its id is kept, so links to it still land. */ -}}
 {{- $content := replaceRE `(?s)<h1([^>]*)>(.*?)</h1>` `<h2 class="spec__title"$1>$2</h2>` .Content 1 -}}
+{{- /* Every language ends with the FAQ (see toc.html). Its questions are set as a list,
+       each opening its own answer. */ -}}
+{{- $chunks := split $content "<h2 " -}}
+{{- $questions := split (index (last 1 $chunks) 0) "<h3 " -}}
+{{- $faq := index $questions 0 -}}
+{{- range after 1 $questions -}}
+  {{- $faq = printf "%s<details class=\"faq\"><summary><h3 %s</details>" $faq (replace . "</h3>" "</h3></summary>" 1) -}}
+{{- end -}}
+{{- $content = delimit (append (slice $faq) (first (sub (len $chunks) 1) $chunks)) "<h2 " -}}
 <section id="spec" class="spec" aria-label="{{ i18n "spec_eyebrow" }}">
   <div class="container doc-grid">
     <aside class="doc-aside">
