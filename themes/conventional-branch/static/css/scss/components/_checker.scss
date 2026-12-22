@@ -82,13 +82,13 @@
   color: $ink;
   font: inherit;
   letter-spacing: 0;
-  caret-color: $color-primary;
+  caret-color: $color-primary-heading;
 
   &:focus,
   &:focus-visible {
     outline: none;
-    border-bottom-color: $color-primary;
-    box-shadow: 0 1px 0 $color-primary;
+    border-bottom-color: $color-primary-heading;
+    box-shadow: 0 1px 0 $color-primary-heading;
   }
 }
 
@@ -139,19 +139,22 @@
 
 .checker__error {
   display: flex;
-  align-items: flex-start;
   gap: 14px;
 }
 
 .checker__error-icon {
+  display: flex;
+  align-items: center;
+  height: 44px;
   color: $invalid;
 }
 
 .checker__error-body {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  min-height: 44px;
 }
 
 .checker__message {
@@ -202,7 +205,9 @@
   }
 }
 
+// As tall as a reason with a name to try, so the page below stays put while typing.
 .checker__result {
+  min-height: 44px;
   margin-top: 26px;
 }
 
@@ -234,6 +239,14 @@
   .checker__top {
     flex-direction: column;
     align-items: flex-start;
+  }
+
+  .checker__result {
+    min-height: 120px;
+  }
+
+  .checker__error-icon {
+    height: 26px;
   }
 
   .checker__message {

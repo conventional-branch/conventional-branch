@@ -349,9 +349,8 @@
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
         gap: 2px 12px;
-        padding: 10px 12px;
-        border: 1px solid $rule;
-        border-top: 0;
+        padding: 10px 0;
+        border-bottom: 1px solid $rule;
       }
 
       td {
