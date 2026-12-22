@@ -197,6 +197,18 @@ Les agents de codage IA (GitHub Copilot, Cursor, Claude Code, OpenAI Codex, etc.
 
 Le préfixe générique `ai/` est disponible pour tout agent IA sans préfixe dédié, ou pour les équipes qui préfèrent un identifiant neutre vis-à-vis du fournisseur. C'est la nouvelle fonctionnalité clé publiée dans **v1.1.0** — pour un résumé complet des changements entre versions, voir l'entrée FAQ ci-dessus.
 
+### Mon agent IA nomme les branches `claude/…` ou `codex/…`. Comment obtenir `feature/…` à la place ?
+
+Ajoutez cette phrase à `AGENTS.md`, ainsi qu'à `CLAUDE.md` si votre dépôt en contient un :
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+L'extrait complet se trouve sur la [page de mise en application](/enforce/#ai-coding-agents).
+
 ### Comment gérer les branches à longue durée de vie comme `develop` ou `staging` ?
 
 Les branches d'intégration ou d'environnement à longue durée de vie (par ex., `develop` ou, de façon spécifique au projet, `staging`, `production`) sont traitées comme des branches principales et ne nécessitent pas de préfixe. Dans la grammaire formelle ci‑dessus, seules les branches `main`/`master`/`develop` sont normalisées en tant que `trunk-branch` ; d'autres noms comme `staging` ou `production` relèvent d'extensions propres au projet et doivent être documentés et configurés explicitement dans les outils de validation. Elles doivent être nommées de manière cohérente dans tout le projet.

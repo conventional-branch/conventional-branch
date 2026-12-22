@@ -197,6 +197,18 @@ Agentes de codificação de IA (GitHub Copilot, Cursor, Claude Code, OpenAI Code
 
 O prefixo genérico `ai/` está disponível para qualquer agente de IA sem um prefixo dedicado, ou para equipes que preferem um identificador neutro em relação ao fornecedor. Esta é a principal novidade lançada na **v1.1.0** — para um resumo completo das mudanças entre versões, veja a pergunta frequente acima.
 
+### Meu agente de IA nomeia branches como `claude/…` ou `codex/…`. Como uso `feature/…`?
+
+Adicione esta frase ao `AGENTS.md` e também ao `CLAUDE.md`, se o seu repositório tiver um:
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+O trecho completo está na [página de aplicação](/enforce/#ai-coding-agents).
+
 ### Como devo lidar com branches de longa duração como `develop` ou `staging`?
 
 Na gramática formal da especificação, apenas `main`, `master` e `develop` são considerados `trunk-branch`. Outros branches de integração ou de ambiente de longa duração (por exemplo, `staging`, `production`) podem ser adotados por cada projeto como extensões específicas da convenção, também sem prefixo, desde que sejam documentados e usados de forma consistente em todo o projeto.

@@ -197,6 +197,18 @@ KI-Codierungsagenten (GitHub Copilot, Cursor, Claude Code, OpenAI Codex usw.) we
 
 Der generische `ai/`-Präfix steht für jeden KI-Agenten ohne dedizierten Präfix zur Verfügung, oder für Teams, die einen anbieterneutralen Identifikator bevorzugen. Dies ist das wichtigste neue Feature, das in **v1.1.0** veröffentlicht wurde — eine vollständige Zusammenfassung der Änderungen zwischen den Versionen finden Sie im FAQ-Eintrag oben.
 
+### Mein KI-Agent nennt Branches `claude/…` oder `codex/…`. Wie bekomme ich stattdessen `feature/…`?
+
+Fügen Sie `AGENTS.md` diesen Satz hinzu, und auch `CLAUDE.md`, falls Ihr Repository eine solche Datei enthält:
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+Das vollständige Snippet steht auf der [Seite zur Durchsetzung](/enforce/#ai-coding-agents).
+
 ### Wie soll ich mit langlebigen Branches wie `develop` oder `staging` umgehen?
 
 In der formalen Grammatik dieser Spezifikation sind nur `main`, `master` und `develop` explizit als Trunk-Branches definiert und benötigen kein Präfix. Als projektspezifische Erweiterung können Teams jedoch zusätzliche langlebige Integrations- oder Umgebungs-Branches (z. B. `staging`, `production`) ohne Präfix verwenden, sofern diese konsistent benannt und in den eingesetzten Tools entsprechend konfiguriert bzw. dokumentiert sind.

@@ -393,10 +393,15 @@ Types: `feature/` (or `feat/`), `bugfix/` (or `fix/`), `hotfix/`, `release/`, `c
 
 Examples: `feature/add-login-page`, `bugfix/fix-header-overflow`, `release/v1.2.0`.
 
-When you create a branch yourself rather than at a person's direction, prefix it with
-your own agent name instead — `claude/`, `codex/`, `copilot/`, `cursor/`, or the
-vendor-neutral `ai/` — so the branch records who wrote it.
+This includes branches you create on your own: pick the type from the work,
+not from your agent name (`claude/`, `codex/`, `copilot/`, `cursor/`).
 ```
+
+To have branches record which agent wrote them instead, replace that last sentence with
+"Prefix branches you create on your own with your agent name, or `ai/`."
+
+A hosted agent may name the branch before it reads this file; if yours does, change the
+prefix in the tool's own settings.
 
 ## Any other platform
 

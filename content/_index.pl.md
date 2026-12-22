@@ -197,6 +197,18 @@ Agenci kodujący AI (GitHub Copilot, Cursor, Claude Code, OpenAI Codex itp.) są
 
 Generyczny prefiks `ai/` jest dostępny dla każdego agenta AI bez dedykowanego prefiksu lub dla zespołów, które preferują neutralnego dostawcę. To kluczowa nowa funkcja wydana w **v1.1.0** — pełne podsumowanie zmian między wersjami znajduje się w powyższym pytaniu FAQ.
 
+### Mój agent AI nazywa gałęzie `claude/…` lub `codex/…`. Jak uzyskać `feature/…`?
+
+Dodaj tę instrukcję do `AGENTS.md`, a także do `CLAUDE.md`, jeśli jest w Twoim repozytorium:
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+Pełny fragment znajdziesz na [stronie o egzekwowaniu](/enforce/#ai-coding-agents).
+
 ### Jak radzić sobie z długo żyjącymi gałęziami, takimi jak `develop` lub `staging`?
 
 Długo żyjące gałęzie integracyjne lub środowiskowe (np. `develop`, `staging`, `production`) są w praktyce często traktowane jak gałęzie główne i nie wymagają prefiksu, o ile w danym projekcie zostanie to jasno ustalone. Formalna gramatyka ABNF definiuje jednak gałąź główną (`trunk-branch`) jedynie jako `main`, `master` lub `develop`, a dodatkowe nazwy (takie jak `staging` czy `production`) są opcjonalnymi konwencjami specyficznymi dla projektu, które należy odpowiednio udokumentować i skonfigurować w narzędziach.

@@ -196,6 +196,18 @@ AI coding agents (GitHub Copilot, Cursor, Claude Code, OpenAI Codex, etc.) are i
 
 The `ai/` generic prefix is available for any AI agent that does not have a dedicated prefix, or for teams who prefer a vendor-neutral identifier. This is the key new feature released in **v1.1.0** — for a full summary of changes between versions, see the FAQ entry above.
 
+### My AI agent names branches `claude/…` or `codex/…`. How do I get `feature/…` instead?
+
+Add this sentence to `AGENTS.md`, and to `CLAUDE.md` too if your repository has one:
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+The full snippet is on the [enforcement page](/enforce/#ai-coding-agents).
+
 ### How should I handle long-lived branches like `develop` or `staging`?
 
 Long-lived integration or environment branches that are part of the core specification (see the `trunk-branch` rule in the grammar) such as `main`, `master`, or `develop` are treated as trunk branches and do not require a prefix. Teams may additionally choose to treat other long-lived branches (for example, `staging` or `production`) as “trunk-like” branches by convention, but these are team-specific extensions outside the formal grammar. In all cases, such branches should be named consistently across your project.

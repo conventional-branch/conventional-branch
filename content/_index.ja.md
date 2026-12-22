@@ -197,6 +197,18 @@ AI コーディングエージェント（GitHub Copilot、Cursor、Claude Code�
 
 `ai/` 汎用プレフィックスは、専用プレフィックスを持たない AI エージェント、またはベンダーニュートラルな識別子を好むチームのために利用可能です。これは **v1.1.0** でリリースされた主要な新機能です — バージョン間の変更の完全な概要については、上記のよくある質問を参照してください。
 
+### AI エージェントがブランチを `claude/…` や `codex/…` と命名します。`feature/…` にするには？
+
+`AGENTS.md` に次の一文を追加します。リポジトリに `CLAUDE.md` もある場合は、そちらにも追加してください：
+
+```markdown
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
+```
+
+完全なスニペットは[導入ページ](/enforce/#ai-coding-agents)にあります。
+
 ### `develop` や `staging` のような長期存在するブランチはどう扱えばよいですか？
 
 仕様の ABNF では `trunk-branch` は `main` / `master` / `develop` のみを指しますが、運用上、それ以外の長期存在する統合用または環境用ブランチ（例：`staging`、`production`）をプロジェクト独自のトランク相当ブランチとして扱っても構いません（この場合もプレフィックスは不要です）。その際は、これらのブランチ名が仕様の拡張であることを明確に文書化し、プロジェクト全体で一貫した命名を心がけてください。
