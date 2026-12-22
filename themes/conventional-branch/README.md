@@ -2,7 +2,7 @@
 
 The Hugo theme for [conventionalbranch.org](https://conventionalbranch.org/). It keeps the
 look the site has had since 2024: every specification page opens with the site's name
-and the branch mark in white on a blue gradient, and the text below reads like a README on
+and an example branch name in white on a blue gradient, and the text below reads like a README on
 GitHub, near-black on white in the reader's system font with bold blue headings. Code and
 the checker use a monospace (JetBrains Mono). The brand blue is `$color-primary`,
 `#6699CC`, the version half of the adoption badge.
