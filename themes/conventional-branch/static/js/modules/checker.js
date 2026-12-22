@@ -50,10 +50,6 @@ export function initChecker(root) {
     whole: find('[data-bracket="whole"]'),
   };
   const wholeLabel = brackets.whole.querySelector('.bracket__label');
-  const readings = find('[data-readings]');
-  const person = find('[data-person]');
-  const json = find('[data-json]');
-  const pipeline = find('[data-pipeline]');
   const error = find('[data-error]');
   const message = find('[data-message]');
   const fix = find('[data-fix]');
@@ -113,12 +109,6 @@ export function initChecker(root) {
         kind: 'trunk',
         whole: true,
         caption: data.labels.trunk,
-        reading: {
-          person: data.trunkReading.person,
-          human: data.trunkReading.human,
-          json: [['trunk', name]],
-          pipeline: data.trunkReading.pipeline,
-        },
       };
     }
 
@@ -141,16 +131,7 @@ export function initChecker(root) {
     };
 
     if (info && pattern.test(name)) {
-      return {
-        ...parts,
-        state: 'ok',
-        reading: {
-          person: info.person,
-          human: desc.split('-').join(' '),
-          json: [['type', info.type], ['category', info.category], ['description', desc]],
-          pipeline: info.pipeline,
-        },
-      };
+      return { ...parts, state: 'ok' };
     }
     return { ...parts, state: 'bad', message: reason(name, type, desc, parts.typeKnown), fix: suggest(name, type, desc) };
   }
@@ -158,23 +139,9 @@ export function initChecker(root) {
   function fit(length) {
     const width = stage.clientWidth;
     if (!width) return;
-    const largest = Math.min(72, width / 11);
+    const largest = Math.min(44, width / 11);
     const size = Math.max(16, Math.min(largest, width / (Math.max(length, 10) * ADVANCE)));
     stage.style.setProperty('--fs', `${size.toFixed(2)}px`);
-  }
-
-  function renderJson(rows) {
-    json.textContent = '{\n';
-    rows.forEach(([key, value], index) => {
-      const k = document.createElement('span');
-      k.className = 'tok-k';
-      k.textContent = JSON.stringify(key);
-      const v = document.createElement('span');
-      v.className = 'tok-s';
-      v.textContent = JSON.stringify(value);
-      json.append('  ', k, ': ', v, index < rows.length - 1 ? ',\n' : '\n');
-    });
-    json.append('}');
   }
 
   function render() {
@@ -198,18 +165,10 @@ export function initChecker(root) {
       wholeLabel.textContent = result.caption;
     }
 
-    readings.hidden = result.state !== 'ok';
     error.hidden = result.state !== 'bad';
     empty.hidden = result.state !== 'empty';
 
-    if (result.state === 'ok') {
-      person.textContent = `${result.reading.person}: `;
-      const em = document.createElement('em');
-      em.textContent = `“${result.reading.human}”`;
-      person.append(em);
-      renderJson(result.reading.json);
-      pipeline.textContent = result.reading.pipeline;
-    } else if (result.state === 'bad') {
+    if (result.state === 'bad') {
       message.textContent = result.message;
       suggestion = result.fix;
       fix.hidden = !suggestion;

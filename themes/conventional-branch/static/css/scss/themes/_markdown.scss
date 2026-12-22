@@ -99,10 +99,7 @@
   // A branch name broken at a hyphen would look like one that ends in a hyphen, so inline
   // code stays on one line, except on the narrowest phones, where it may not fit.
   code {
-    padding: 0.15em 0.4em;
-    border-radius: $radius-sm;
-    background: $paper-2;
-    font-size: 0.85em;
+    font-size: 0.9em;
 
     @media (min-width: 360px) {
       white-space: nowrap;
@@ -143,8 +140,9 @@
 
   th,
   td {
-    padding: 8px 14px;
-    border: 1px solid $rule;
+    padding-block: 9px;
+    padding-inline: 0 24px;
+    border-bottom: 1px solid $rule;
     text-align: start;
     vertical-align: top;
   }
@@ -155,10 +153,6 @@
 
   td code {
     white-space: nowrap;
-  }
-
-  tbody tr:nth-child(2n) {
-    background: $paper;
   }
 
   // AnchorJS's link beside a heading, for citing a section.
@@ -213,6 +207,55 @@
   @include below($bp-sm) {
     columns: 1;
   }
+}
+
+// The FAQ: a list of questions, each opening its answer.
+.markdown-body .faq {
+  border-bottom: 1px solid $rule;
+
+  summary {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 14px 0;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: "";
+      flex-shrink: 0;
+      width: 8px;
+      height: 8px;
+      margin-inline-end: 3px;
+      border: solid $ink-3;
+      border-width: 0 2px 2px 0;
+      transform: translateY(-3px) rotate(45deg);
+    }
+  }
+
+  &[open] summary::after {
+    transform: rotate(225deg);
+  }
+
+  h3 {
+    margin: 0;
+    color: $ink;
+    font-size: 17px;
+  }
+
+  summary:hover h3 {
+    color: $color-primary-heading;
+  }
+}
+
+// The rules drawn between parts of a section add nothing to its headings.
+.spec__body hr {
+  display: none;
 }
 
 // A code block, wrapped by the script so its copy button stays put while the code
@@ -285,7 +328,7 @@
 
     th,
     td {
-      padding: 8px 10px;
+      padding-inline-end: 16px;
     }
 
     // Each example as a name and its verdict, with the note beneath, so the reason a name
@@ -306,9 +349,8 @@
         display: grid;
         grid-template-columns: minmax(0, 1fr) auto;
         gap: 2px 12px;
-        padding: 10px 12px;
-        border: 1px solid $rule;
-        border-top: 0;
+        padding: 10px 0;
+        border-bottom: 1px solid $rule;
       }
 
       td {

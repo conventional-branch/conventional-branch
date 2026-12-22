@@ -1,26 +1,40 @@
 {{- /* The top of a specification page, in every language and version: the site's name
-       and one-line description beside the branch mark, on the blue the site has always
-       opened with. */ -}}
+       and one-line description beside an example name split into its parts, on the blue the
+       site has always opened with. */ -}}
 {{- $current := partial "version-current.html" . -}}
 {{- $latest := site.Params.versions.current -}}
 {{- $isArchived := ne $current $latest -}}
+{{- /* The same example the checker opens with, so it is a name the specification accepts. */ -}}
+{{- $example := site.Data.home.checker.initial -}}
+{{- $parts := split $example "/" -}}
+{{- $landing := and .IsHome .Site.Params.landing (not $isArchived) -}}
 <section class="hero" aria-labelledby="hero-title">
   <div class="container hero__inner">
     <div class="hero__copy">
       <h1 id="hero-title" class="hero__title">{{ .Param "Title" }}</h1>
       <p class="hero__lead">{{ .Param "Description" }}</p>
-      {{- /* An archived version says so in version-banner.html, at the top of the page,
-             and offers no actions: they belong to the current one. */}}
-      {{- if not $isArchived }}
-      {{- with .Param "Actions" }}
-      <div class="hero__actions">
-        {{- range $i, $action := . }}
-        <a class="button {{ if eq $i 0 }}button--primary{{ else }}button--secondary{{ end }}" href="{{ $action.url }}">{{ $action.label }}</a>
-        {{- end }}
+    </div>
+    <div class="hero__example" style="--chars: {{ len $example }}">
+      <p class="hero__name">{{ index $parts 0 }}<span class="hero__slash">/</span>{{ index $parts 1 }}</p>
+      <div class="hero__brackets" aria-hidden="true">
+        <span class="bracket" style="--len: {{ len (index $parts 0) }}"><span class="bracket__label">{{ i18n "checker_type" }}</span></span>
+        <span class="bracket bracket--sep"></span>
+        <span class="bracket" style="--len: {{ len (index $parts 1) }}"><span class="bracket__label">{{ i18n "checker_description" }}</span></span>
       </div>
-      {{- end }}
+    </div>
+    {{- if $landing }}
+    <a class="hero__try" href="#checker">{{ i18n "checker_label" }}{{ partial "icon.html" (dict "name" "arrow-down" "size" 16) }}</a>
+    {{- end }}
+    {{- /* An archived version says so in version-banner.html, at the top of the page,
+           and offers no actions: they belong to the current one. */}}
+    {{- if not $isArchived }}
+    {{- with .Param "Actions" }}
+    <div class="hero__actions">
+      {{- range $i, $action := . }}
+      <a class="button {{ if eq $i 0 }}button--primary{{ else }}button--secondary{{ end }}" href="{{ $action.url }}">{{ $action.label }}</a>
       {{- end }}
     </div>
-    <span class="hero__mark">{{ partial "svg-branch.html" (dict "size" 180) }}</span>
+    {{- end }}
+    {{- end }}
   </div>
 </section>

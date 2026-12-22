@@ -1,8 +1,8 @@
 // Conventional Branch — design tokens.
 //
-// The site keeps the look it has had since 2024: the brand blue, a blue hero with the
-// branch mark, and text on white in the reader's own system font, with a monospace for
-// what machines read. Sections written for machines, like the checker, sit on ink.
+// The site keeps the look it has had since 2024: the brand blue, a blue hero with an
+// example branch name, and text on white in the reader's own system font, with a monospace
+// for what machines read. Only the footer and the maintainer's section on About sit on ink.
 
 // --- Brand ------------------------------------------------------------------------
 
@@ -25,13 +25,13 @@ $hero-to: #4577B8;
 
 // --- Light grounds ----------------------------------------------------------------
 
-$paper: #F6F8FA;   // code blocks, zebra rows, quiet panels
-$paper-2: #EEF1F4; // inline code, alternate sections
+$paper: #F6F8FA;   // code blocks, the checker, quiet panels
+$paper-2: #EEF1F4; // hovered menu entries, the layers on Enforce
 $card: #FFFFFF;
 $rule: #D8DEE4;
 $rule-strong: #C5CDD5;
 
-// --- Ink: text, and the machine-facing ground -------------------------------------
+// --- Ink: text, and the dark ground -------------------------------------------------
 
 $ink: #111A27;
 $ink-2: #3A4555;     // secondary copy, 9.7:1 on white
@@ -42,13 +42,10 @@ $on-ink: #F7F6F1;
 $on-ink-2: #A9B4C4;
 $on-ink-3: #7F8A9B;
 $on-ink-code: #D8DEE8;
-$on-ink-chip: #C9D3E0;
 $ink-line: #263244;
 $ink-line-2: #2F3B4E;
 
 $blue-on-ink: #8FB8E3;
-$sand-on-ink: #E3B98A;
-$orange-on-ink: #F0955A;
 
 // --- Reading: the Markdown pages ---------------------------------------------------
 

@@ -4,8 +4,9 @@
   padding: clamp(56px, 7vw, 96px) 0;
 }
 
-.section--paper2 {
-  background: $paper-2;
+// Follows a section on the same ground.
+.section--tight {
+  padding-top: 0;
 }
 
 .section--ink {

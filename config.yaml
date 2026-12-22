@@ -41,7 +41,7 @@ languages:
       ogLocale: en_US
       title: Conventional Branch
       description: A specification for adding human and machine readable meaning to branch names
-      # Shows the homepage's mission, principles and adoption sections. Their copy is in
+      # Shows the homepage's checker, mission and adoption sections. Their copy is in
       # i18n/en.yaml: translate it into i18n/<lang>.yaml before turning this on for
       # another language, so that no page mixes two languages.
       landing: true

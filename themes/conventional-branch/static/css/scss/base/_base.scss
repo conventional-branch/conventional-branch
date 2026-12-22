@@ -51,7 +51,7 @@ a {
 }
 
 // On the grey grounds the brand blue ring is too faint, so it takes the deeper blue.
-.section--paper2 :focus-visible,
+.checker :focus-visible,
 .layers :focus-visible,
 .code-block :focus-visible {
   outline-color: $color-primary-heading;

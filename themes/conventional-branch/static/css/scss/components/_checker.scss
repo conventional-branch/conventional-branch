@@ -1,11 +1,10 @@
 @use "./../abstracts/index" as *;
 
-// The branch-name checker: a name typed in large mono, bracketed into its parts, and
-// read three ways.
+// The branch-name checker: a name typed in large mono, bracketed into its parts, with a
+// one-line verdict, or what is wrong and a valid name to try.
 .checker {
   padding: 60px 0 52px;
-  background: $ink;
-  color: $on-ink;
+  background: $paper;
 }
 
 .checker__top {
@@ -19,7 +18,7 @@
 .checker__label {
   @include eyebrow;
   margin: 0;
-  color: $on-ink-2;
+  color: $ink-2;
 }
 
 .checker__examples {
@@ -36,7 +35,7 @@
 
 .checker__examples-label {
   margin-inline-end: 6px;
-  color: $on-ink-3;
+  color: $ink-3;
   font-size: 13px;
 }
 
@@ -44,16 +43,16 @@
   @include mono;
   height: 32px;
   padding: 0 10px;
-  border: 1px solid $ink-line-2;
+  border: 1px solid $rule-strong;
   border-radius: $radius-sm;
   background: transparent;
-  color: $on-ink-chip;
+  color: $ink-2;
   font-size: 13px;
   cursor: pointer;
 
   &:hover {
-    border-color: $color-primary;
-    color: $on-ink;
+    border-color: $color-primary-heading;
+    color: $color-primary-heading;
   }
 }
 
@@ -61,7 +60,7 @@
 // measured in `ch` — in a monospace face, one character each. A branch name reads left
 // to right in every language, so the stage does too, even on a right-to-left page.
 .checker__stage {
-  --fs: clamp(26px, 5.2vw, 72px);
+  --fs: clamp(26px, 5.2vw, 44px);
   direction: ltr;
   margin-top: 26px;
   font-family: $font-mono;
@@ -77,19 +76,19 @@
   margin: 0;
   padding: 0;
   border: 0;
-  border-bottom: 1px solid $ink-line-2;
+  border-bottom: 1px solid $rule-strong;
   border-radius: 0;
   background: transparent;
-  color: $on-ink;
+  color: $ink;
   font: inherit;
   letter-spacing: 0;
-  caret-color: $color-primary;
+  caret-color: $color-primary-heading;
 
   &:focus,
   &:focus-visible {
     outline: none;
-    border-bottom-color: $color-primary;
-    box-shadow: 0 1px 0 $color-primary;
+    border-bottom-color: $color-primary-heading;
+    box-shadow: 0 1px 0 $color-primary-heading;
   }
 }
 
@@ -106,7 +105,7 @@
   align-items: center;
   gap: 8px;
   width: calc(var(--len, 1) * 1ch);
-  color: $blue-on-ink;
+  color: $color-primary-heading;
 
   &::before {
     content: "";
@@ -119,7 +118,7 @@
   }
 
   &.is-bad {
-    color: $orange-on-ink;
+    color: $invalid;
   }
 }
 
@@ -138,87 +137,24 @@
   white-space: nowrap;
 }
 
-.checker__result {
-  min-height: 150px;
-  margin-top: 30px;
-}
-
-.checker__readings {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  column-gap: 32px;
-}
-
-.reading {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding-top: 18px;
-  border-top: 1px solid $ink-line;
-}
-
-.reading__label {
-  @include eyebrow;
-  color: $on-ink-3;
-}
-
-.reading__person {
-  margin: 0;
-  font-size: 22px;
-  font-weight: 600;
-  line-height: 1.35;
-  color: $on-ink;
-
-  em {
-    color: $blue-on-ink;
-  }
-}
-
-.tok-k {
-  color: $blue-on-ink;
-}
-
-.tok-s {
-  color: $sand-on-ink;
-}
-
-.reading__json {
-  margin: 0;
-  overflow-x: auto;
-  color: $on-ink-2;
-  font-size: 14px;
-  line-height: 22px;
-}
-
-.reading__pipeline {
-  margin: 0;
-  color: $on-ink-code;
-  font-size: 17px;
-  line-height: 1.5;
-}
-
-.reading__note {
-  color: $on-ink-3;
-  font-size: 13px;
-}
-
 .checker__error {
   display: flex;
-  align-items: flex-start;
-  gap: 18px;
-  padding-top: 22px;
-  border-top: 1px solid $ink-line;
+  gap: 14px;
 }
 
 .checker__error-icon {
-  color: $orange-on-ink;
+  display: flex;
+  align-items: center;
+  height: 44px;
+  color: $invalid;
 }
 
 .checker__error-body {
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  min-height: 44px;
 }
 
 .checker__message {
@@ -226,7 +162,7 @@
   font-size: 22px;
   font-weight: 600;
   line-height: 1.35;
-  color: $on-ink;
+  color: $ink;
 }
 
 .checker__fix {
@@ -237,8 +173,8 @@
   padding: 8px 16px;
   border: 0;
   border-radius: $radius-sm;
-  background: $color-primary;
-  color: $ink;
+  background: $color-primary-heading;
+  color: #FFFFFF;
   font-family: $font-sans;
   font-size: 15px;
   font-weight: 600;
@@ -251,33 +187,27 @@
   }
 
   &:hover {
-    background: $blue-on-ink;
+    background: $color-button-hover;
   }
 }
 
 .checker__empty {
-  padding-top: 22px;
-  border-top: 1px solid $ink-line;
-
   p {
     margin: 0;
     font-size: 22px;
     line-height: 1.35;
-    color: $on-ink-2;
+    color: $ink-2;
   }
 
   .mono {
     font-size: 0.8em;
-    color: $on-ink;
+    color: $ink;
   }
 }
 
-.checker__foot {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
+// As tall as a reason with a name to try, so the page below stays put while typing.
+.checker__result {
+  min-height: 44px;
   margin-top: 26px;
 }
 
@@ -287,49 +217,17 @@
   align-items: center;
   gap: 10px;
   margin: 0;
-  color: $blue-on-ink;
+  color: $color-primary-heading;
   font-size: 13px;
 
   .checker__status-icon {
     display: flex;
   }
 
-  .checker__status-icon--bad {
-    display: none;
-  }
-
-  &.is-bad {
-    color: $orange-on-ink;
-
-    .checker__status-icon--ok {
-      display: none;
-    }
-
-    .checker__status-icon--bad {
-      display: flex;
-    }
-  }
-
+  // Otherwise the text below says what is wrong, or what to type.
+  &.is-bad,
   &.is-waiting {
-    color: $on-ink-3;
-
-    .checker__status-icon {
-      display: none;
-    }
-  }
-}
-
-.checker__note {
-  margin: 0;
-  color: $on-ink-3;
-  font-size: 13px;
-
-  a {
-    color: $blue-on-ink;
-
-    &:hover {
-      color: #FFFFFF;
-    }
+    display: none;
   }
 }
 
@@ -343,12 +241,14 @@
     align-items: flex-start;
   }
 
-  .checker__readings {
-    grid-template-columns: 1fr;
-    row-gap: 18px;
+  .checker__result {
+    min-height: 120px;
   }
 
-  .reading__person,
+  .checker__error-icon {
+    height: 26px;
+  }
+
   .checker__message {
     font-size: 19px;
   }
