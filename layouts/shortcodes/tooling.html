@@ -14,7 +14,7 @@
   {{- $text := index $textByLang $lang | default (index $textByLang "en") -}}
   <li>
     <a href="{{ .url }}">{{ .name }}</a>:
-    {{ $text }}
+    {{ $text | markdownify }}
   </li>
   {{ end }}
 </ul>
