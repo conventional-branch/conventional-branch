@@ -96,11 +96,17 @@
     vertical-align: middle;
   }
 
+  // A branch name broken at a hyphen would look like one that ends in a hyphen, so inline
+  // code stays on one line, except on the narrowest phones, where it may not fit.
   code {
     padding: 0.15em 0.4em;
     border-radius: $radius-sm;
     background: $paper-2;
     font-size: 0.85em;
+
+    @media (min-width: 360px) {
+      white-space: nowrap;
+    }
   }
 
   pre {
@@ -118,6 +124,7 @@
       border-radius: 0;
       background: none;
       font-size: inherit;
+      white-space: inherit;
     }
   }
 
@@ -146,7 +153,6 @@
     font-weight: 600;
   }
 
-  // A branch name broken at a hyphen would look like one that ends in a hyphen.
   td code {
     white-space: nowrap;
   }
@@ -217,12 +223,12 @@
 
   pre {
     margin: 0;
-    padding-right: 96px;
   }
 
+  // On the block's top edge, where it covers no code however long the first line is.
   .copy-button {
     position: absolute;
-    top: 10px;
+    top: -15px;
     right: 10px;
     opacity: 0;
     transition: opacity 0.15s ease;
@@ -238,10 +244,10 @@
   @media (hover: none) {
     pre {
       padding-top: 48px;
-      padding-right: 20px;
     }
 
     .copy-button {
+      top: 10px;
       opacity: 1;
     }
   }
@@ -275,6 +281,46 @@
   .markdown-body {
     h2 {
       margin-top: 40px;
+    }
+
+    th,
+    td {
+      padding: 8px 10px;
+    }
+
+    // Each example as a name and its verdict, with the note beneath, so the reason a name
+    // is invalid is not cut off.
+    .examples {
+      width: 100%;
+      border-top: 1px solid $rule;
+
+      thead {
+        @include visually-hidden;
+      }
+
+      tbody {
+        display: block;
+      }
+
+      tr {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 2px 12px;
+        padding: 10px 12px;
+        border: 1px solid $rule;
+        border-top: 0;
+      }
+
+      td {
+        padding: 0;
+        border: 0;
+      }
+
+      td:last-child {
+        grid-column: 1 / -1;
+        color: $ink-3;
+        font-size: 14px;
+      }
     }
 
     pre {

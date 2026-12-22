@@ -33,8 +33,8 @@ seoDescription: "Git 分支命名规范：feature/、bugfix/、hotfix/、release
 ```
 
 **用途前缀（Purpose Prefixes）** — 描述工作的意图：
-- **`feature/`** (或 **`feat/`**)：用于新功能（例如 `feature/add-login-page`, `feat/add-login-page`）
-- **`bugfix/`** (或 **`fix/`**)：用于错误修复（例如 `bugfix/fix-header-bug`, `fix/header-bug`）
+- **`feature/`**（或 **`feat/`**）：用于新功能（例如 `feature/add-login-page`、`feat/add-login-page`）
+- **`bugfix/`**（或 **`fix/`**）：用于错误修复（例如 `bugfix/fix-header-bug`、`fix/header-bug`）
 - **`hotfix/`**：用于紧急修复（例如 `hotfix/security-patch`）
 - **`release/`**：用于准备发布的分支（例如 `release/v1.2.0`）
 - **`chore/`**：用于非代码任务，如依赖项、文档更新（例如 `chore/update-dependencies`）
@@ -48,8 +48,8 @@ seoDescription: "Git 分支命名规范：feature/、bugfix/、hotfix/、release
 
 ### 基本规则
 
-1. **使用小写字母、数字、连字符和点**：描述必须（MUST）只使用小写字母 (`a-z`)、数字 (`0-9`)、用于分隔单词的连字符 (`-`) 和点 (`.`)，禁止（MUST NOT）包含大写字母、特殊字符、下划线或空格。任何分支的描述中都可以（MAY）使用点，通常用于表示版本号（例如 `release/v1.2.0`、`chore/upgrade-node-v20.11`）。
-2. **禁止连续、开头或结尾的连字符或点**：连字符和点禁止（MUST NOT）连续出现（例如 `feature/new--login`, `release/v1.-2.0`），也禁止出现在描述的开头或结尾（例如 `feature/-new-login`, `release/v1.2.0.`）。
+1. **使用小写字母、数字、连字符和点**：描述必须（MUST）只使用小写字母（`a-z`）、数字（`0-9`）、用于分隔单词的连字符（`-`）和点（`.`），禁止（MUST NOT）包含大写字母、特殊字符、下划线或空格。任何分支的描述中都可以（MAY）使用点，通常用于表示版本号（例如 `release/v1.2.0`、`chore/upgrade-node-v20.11`）。
+2. **禁止连续、开头或结尾的连字符或点**：连字符和点禁止（MUST NOT）连续出现（例如 `feature/new--login`、`release/v1.-2.0`），也禁止出现在描述的开头或结尾（例如 `feature/-new-login`、`release/v1.2.0.`）。
 3. **保持清晰简洁**：分支名称应当（SHOULD）简明扼要，清楚表达工作的内容和目的。
 4. **包含工单编号**：如果适用，描述应当（SHOULD）包含项目管理工具中的工单编号，以便于追踪。工单编号与描述的其余部分一样使用小写（`PROJ-123` 写作 `proj-123`）。例如，对于工单 `issue-123`，分支名称可以是 `feature/issue-123-new-login`。
 
@@ -106,7 +106,7 @@ DIGIT           = %x30-39   ; 数字 0-9
 ## 结论
 
 - **清晰的沟通**：仅凭分支名称就能清楚地了解代码更改的目的。
-- **自动化友好**：轻松挂接自动化流程（例如，针对 `feature`, `release` 等的不同工作流程）。
+- **自动化友好**：轻松挂接自动化流程（例如，针对 `feature`、`release` 等的不同工作流程）。
 - **可扩展性**：适用于许多开发人员同时处理不同任务的大型团队。
 
 总之，约定式分支旨在改善 Git 工作流程中的项目组织、沟通和自动化。
