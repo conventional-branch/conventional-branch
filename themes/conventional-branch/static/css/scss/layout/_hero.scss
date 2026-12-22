@@ -87,11 +87,11 @@
   }
 }
 
-// An example name and its two parts. The name fills the column at 22 characters of 0.6em,
-// and the brackets under it are measured in the same characters, as in the checker. It
-// reads left to right in every language.
+// An example name and its two parts. The name fills the column whatever its length, at
+// 0.6em a character, and the brackets under it are measured in the same characters, as in
+// the checker. It reads left to right in every language.
 .hero__example {
-  --fs: calc(100cqi / 13.25);
+  --fs: calc(100cqi / (var(--chars) * 0.6 + 0.05));
   grid-column: 8 / span 5;
   grid-row: 1;
   container-type: inline-size;

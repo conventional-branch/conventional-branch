@@ -14,7 +14,7 @@
       <h1 id="hero-title" class="hero__title">{{ .Param "Title" }}</h1>
       <p class="hero__lead">{{ .Param "Description" }}</p>
     </div>
-    <div class="hero__example">
+    <div class="hero__example" style="--chars: {{ len $example }}">
       <p class="hero__name">{{ index $parts 0 }}<span class="hero__slash">/</span>{{ index $parts 1 }}</p>
       <div class="hero__brackets" aria-hidden="true">
         <span class="bracket" style="--len: {{ len (index $parts 0) }}"><span class="bracket__label">{{ i18n "checker_type" }}</span></span>
