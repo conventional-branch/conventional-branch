@@ -199,10 +199,12 @@ v1.1.0 добавляет **Префиксы источника ИИ-агент�
 
 ### Мой ИИ-агент называет ветки `claude/…` или `codex/…`. Как получить `feature/…`?
 
-Добавьте одну строку в `AGENTS.md`, а также в `CLAUDE.md`, если он есть в вашем репозитории:
+Добавьте эту инструкцию в `AGENTS.md`, а также в `CLAUDE.md`, если он есть в вашем репозитории:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Агенты, работающие на вашем компьютере, ей следуют. Облачные агенты (Copilot, Cursor Cloud Agents, Codex в облаке) создают ветку до того, как прочитают файл; измените префикс в их настройках, если такая настройка есть. Полный фрагмент — на [странице о применении](/enforce/#ai-coding-agents).

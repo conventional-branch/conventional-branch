@@ -199,10 +199,12 @@ Generyczny prefiks `ai/` jest dostępny dla każdego agenta AI bez dedykowanego 
 
 ### Mój agent AI nazywa gałęzie `claude/…` lub `codex/…`. Jak uzyskać `feature/…`?
 
-Dodaj jedną linię do `AGENTS.md`, a także do `CLAUDE.md`, jeśli jest w Twoim repozytorium:
+Dodaj tę instrukcję do `AGENTS.md`, a także do `CLAUDE.md`, jeśli jest w Twoim repozytorium:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Agenci działający na Twoim komputerze się do niej stosują. Agenci hostowani (Copilot, Cursor Cloud Agents, Codex w chmurze) tworzą gałąź, zanim przeczytają plik; zmień prefiks w ich ustawieniach, jeśli to możliwe. Pełny fragment znajdziesz na [stronie o egzekwowaniu](/enforce/#ai-coding-agents).

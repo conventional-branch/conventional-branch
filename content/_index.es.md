@@ -199,10 +199,12 @@ El prefijo genérico `ai/` está disponible para cualquier agente de IA que no t
 
 ### Mi agente de IA nombra las ramas `claude/…` o `codex/…`. ¿Cómo consigo `feature/…`?
 
-Añada una línea a `AGENTS.md`, y también a `CLAUDE.md` si su repositorio lo tiene:
+Añada esta frase a `AGENTS.md`, y también a `CLAUDE.md` si su repositorio lo tiene:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Los agentes que se ejecutan en su máquina la siguen. Los agentes alojados (Copilot, Cursor Cloud Agents, Codex en la nube) crean la rama antes de leer el archivo; cambie el prefijo en su configuración si la ofrecen. El fragmento completo está en la [página de aplicación](/enforce/#ai-coding-agents).

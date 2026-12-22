@@ -199,10 +199,12 @@ Der generische `ai/`-Präfix steht für jeden KI-Agenten ohne dedizierten Präfi
 
 ### Mein KI-Agent nennt Branches `claude/…` oder `codex/…`. Wie bekomme ich stattdessen `feature/…`?
 
-Fügen Sie `AGENTS.md` eine Zeile hinzu, und auch `CLAUDE.md`, falls Ihr Repository eine solche Datei enthält:
+Fügen Sie `AGENTS.md` diesen Satz hinzu, und auch `CLAUDE.md`, falls Ihr Repository eine solche Datei enthält:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Agenten, die auf Ihrem Rechner laufen, halten sich daran. Gehostete Agenten (Copilot, Cursor Cloud Agents, Codex in der Cloud) legen den Branch an, bevor sie die Datei lesen; ändern Sie das Präfix in deren Einstellungen, sofern es eine gibt. Das vollständige Snippet steht auf der [Seite zur Durchsetzung](/enforce/#ai-coding-agents).

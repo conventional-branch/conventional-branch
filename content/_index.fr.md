@@ -199,10 +199,12 @@ Le préfixe générique `ai/` est disponible pour tout agent IA sans préfixe d�
 
 ### Mon agent IA nomme les branches `claude/…` ou `codex/…`. Comment obtenir `feature/…` à la place ?
 
-Ajoutez une ligne à `AGENTS.md`, ainsi qu'à `CLAUDE.md` si votre dépôt en contient un :
+Ajoutez cette phrase à `AGENTS.md`, ainsi qu'à `CLAUDE.md` si votre dépôt en contient un :
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Les agents qui tournent sur votre machine la suivent. Les agents hébergés (Copilot, Cursor Cloud Agents, Codex dans le cloud) créent la branche avant de lire le fichier : changez le préfixe dans leurs paramètres s'ils le permettent. L'extrait complet se trouve sur la [page de mise en application](/enforce/#ai-coding-agents).

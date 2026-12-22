@@ -198,10 +198,12 @@ AI 編碼智能體（GitHub Copilot、Cursor、Claude Code、OpenAI Codex 等）
 
 ### AI 智能體把分支命名為 `claude/…` 或 `codex/…`，怎麼讓它改用 `feature/…`？
 
-在 `AGENTS.md` 加一行；如果儲存庫裡也有 `CLAUDE.md`，同樣加上這一行：
+在 `AGENTS.md` 加上這句話；如果儲存庫裡也有 `CLAUDE.md`，同樣加上：
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 在你本機執行的智能體會照做。託管型智能體（Copilot、Cursor Cloud Agents、雲端 Codex）在讀到這個檔案之前就已建立分支，請在它們的設定中修改前綴（若有提供）。完整片段見[啟用頁面](/enforce/#ai-coding-agents)。

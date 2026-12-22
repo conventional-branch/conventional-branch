@@ -198,10 +198,12 @@ The `ai/` generic prefix is available for any AI agent that does not have a dedi
 
 ### My AI agent names branches `claude/…` or `codex/…`. How do I get `feature/…` instead?
 
-Add one line to `AGENTS.md`, and to `CLAUDE.md` too if your repository has one:
+Add this sentence to `AGENTS.md`, and to `CLAUDE.md` too if your repository has one:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Agents that run on your machine follow it. Hosted agents (Copilot, Cursor Cloud Agents, Codex in the cloud) name the branch before they read the file; change the prefix in their settings where they offer one. The full snippet is on the [enforcement page](/enforce/#ai-coding-agents).

@@ -196,10 +196,12 @@ v1.1.0 เพิ่ม **คำนำหน้าแหล่งที่มา�
 
 ### AI agent ของฉันตั้งชื่อ Branch เป็น `claude/…` หรือ `codex/…` จะให้ใช้ `feature/…` แทนได้อย่างไร?
 
-เพิ่มหนึ่งบรรทัดใน `AGENTS.md` และใน `CLAUDE.md` ด้วยหาก repository ของคุณมีไฟล์นี้:
+เพิ่มข้อความนี้ใน `AGENTS.md` และใน `CLAUDE.md` ด้วยหาก repository ของคุณมีไฟล์นี้:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
 Agent ที่ทำงานบนเครื่องของคุณจะทำตาม ส่วน Agent แบบโฮสต์ (Copilot, Cursor Cloud Agents, Codex บนคลาวด์) จะสร้าง Branch ก่อนอ่านไฟล์นี้ ให้เปลี่ยน prefix ในการตั้งค่าของเครื่องมือนั้นหากมีให้ตั้ง ดูตัวอย่างฉบับเต็มได้ที่[หน้าการบังคับใช้](/enforce/#ai-coding-agents)

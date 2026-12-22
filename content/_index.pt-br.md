@@ -199,13 +199,15 @@ O prefixo genérico `ai/` está disponível para qualquer agente de IA sem um pr
 
 ### Meu agente de IA nomeia branches como `claude/…` ou `codex/…`. Como uso `feature/…`?
 
-Adicione uma linha ao `AGENTS.md` e também ao `CLAUDE.md`, se o seu repositório tiver um:
+Adicione esta frase ao `AGENTS.md` e também ao `CLAUDE.md`, se o seu repositório tiver um:
 
 ```markdown
-Branch names follow [Conventional Branch](https://conventionalbranch.org/): pick the type from the work (`feature/`, `bugfix/`, `chore/`...), never your agent name.
+Branch names follow [Conventional Branch](https://conventionalbranch.org/):
+pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
+never your agent name.
 ```
 
-Agentes que rodam na sua máquina seguem essa linha. Agentes hospedados (Copilot, Cursor Cloud Agents, Codex na nuvem) criam o branch antes de ler o arquivo; altere o prefixo nas configurações deles, se houver. O trecho completo está na [página de aplicação](/enforce/#ai-coding-agents).
+Agentes que rodam na sua máquina seguem essa instrução. Agentes hospedados (Copilot, Cursor Cloud Agents, Codex na nuvem) criam o branch antes de ler o arquivo; altere o prefixo nas configurações deles, se houver. O trecho completo está na [página de aplicação](/enforce/#ai-coding-agents).
 
 ### Como devo lidar com branches de longa duração como `develop` ou `staging`?
 
