@@ -206,7 +206,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-الوكلاء الذين يعملون على جهازك يتّبعونه. أما الوكلاء المستضافون (Copilot وCursor Cloud Agents وCodex السحابي) فينشئون الفرع قبل قراءة الملف، لذا غيّر البادئة من إعداداتهم إن وُجدت. المقتطف الكامل في [صفحة التطبيق](/enforce/#ai-coding-agents).
+المقتطف الكامل في [صفحة التطبيق](/enforce/#ai-coding-agents).
 
 ### كيف أتعامل مع الفروع طويلة الأمد مثل `develop` أو `staging`؟
 

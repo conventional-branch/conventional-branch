@@ -206,7 +206,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-Agents that run on your machine follow it. Hosted agents (Copilot, Cursor Cloud Agents, Codex in the cloud) name the branch before they read the file; change the prefix in their settings where they offer one. The full snippet is on the [enforcement page](/enforce/#ai-coding-agents).
+The full snippet is on the [enforcement page](/enforce/#ai-coding-agents).
 
 ### How should I handle long-lived branches like `develop` or `staging`?
 

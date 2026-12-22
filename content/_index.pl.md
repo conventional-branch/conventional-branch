@@ -207,7 +207,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-Agenci działający na Twoim komputerze się do niej stosują. Agenci hostowani (Copilot, Cursor Cloud Agents, Codex w chmurze) tworzą gałąź, zanim przeczytają plik; zmień prefiks w ich ustawieniach, jeśli to możliwe. Pełny fragment znajdziesz na [stronie o egzekwowaniu](/enforce/#ai-coding-agents).
+Pełny fragment znajdziesz na [stronie o egzekwowaniu](/enforce/#ai-coding-agents).
 
 ### Jak radzić sobie z długo żyjącymi gałęziami, takimi jak `develop` lub `staging`?
 

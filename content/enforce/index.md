@@ -400,9 +400,8 @@ not from your agent name (`claude/`, `codex/`, `copilot/`, `cursor/`).
 To have branches record which agent wrote them instead, replace that last sentence with
 "Prefix branches you create on your own with your agent name, or `ai/`."
 
-Hosted agents name the branch before they read this file, so it cannot change their
-prefix. Set it in the tool where it has a setting, such as `branch_prefix` in
-`anthropics/claude-code-action` or the branch prefix of Cursor's Cloud Agents.
+A hosted agent may name the branch before it reads this file; if yours does, change the
+prefix in the tool's own settings.
 
 ## Any other platform
 

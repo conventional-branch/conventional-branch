@@ -207,7 +207,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-手元のマシンで動くエージェントはこれに従います。ホスト型のエージェント（Copilot、Cursor Cloud Agents、クラウド版 Codex）はこのファイルを読む前にブランチを作成するため、設定がある場合はそちらでプレフィックスを変更してください。完全なスニペットは[導入ページ](/enforce/#ai-coding-agents)にあります。
+完全なスニペットは[導入ページ](/enforce/#ai-coding-agents)にあります。
 
 ### `develop` や `staging` のような長期存在するブランチはどう扱えばよいですか？
 

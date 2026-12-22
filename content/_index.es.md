@@ -207,7 +207,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-Los agentes que se ejecutan en su máquina la siguen. Los agentes alojados (Copilot, Cursor Cloud Agents, Codex en la nube) crean la rama antes de leer el archivo; cambie el prefijo en su configuración si la ofrecen. El fragmento completo está en la [página de aplicación](/enforce/#ai-coding-agents).
+El fragmento completo está en la [página de aplicación](/enforce/#ai-coding-agents).
 
 ### ¿Cómo debo manejar ramas de larga duración como `develop` o `staging`?
 

@@ -206,7 +206,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-在你本机运行的智能体会照做。托管型智能体（Copilot、Cursor Cloud Agents、云端 Codex）在读到这个文件之前就已建好分支，请在它们的设置里修改前缀（如果有这个设置）。完整片段见[启用页面](/enforce/#ai-coding-agents)。
+完整片段见[启用页面](/enforce/#ai-coding-agents)。
 
 ### 如何处理 `develop` 或 `staging` 等长期存在的分支？
 

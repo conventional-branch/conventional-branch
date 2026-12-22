@@ -204,7 +204,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-Agent ที่ทำงานบนเครื่องของคุณจะทำตาม ส่วน Agent แบบโฮสต์ (Copilot, Cursor Cloud Agents, Codex บนคลาวด์) จะสร้าง Branch ก่อนอ่านไฟล์นี้ ให้เปลี่ยน prefix ในการตั้งค่าของเครื่องมือนั้นหากมีให้ตั้ง ดูตัวอย่างฉบับเต็มได้ที่[หน้าการบังคับใช้](/enforce/#ai-coding-agents)
+ดูตัวอย่างฉบับเต็มได้ที่[หน้าการบังคับใช้](/enforce/#ai-coding-agents)
 
 ### ฉันควรจัดการกับ Branch ที่มีอายุยาวนานอย่าง `develop` หรือ `staging` อย่างไร?
 

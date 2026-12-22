@@ -207,7 +207,7 @@ pick the type from the work (`feature/`, `bugfix/`, `chore/`...),
 never your agent name.
 ```
 
-Agentes que rodam na sua máquina seguem essa instrução. Agentes hospedados (Copilot, Cursor Cloud Agents, Codex na nuvem) criam o branch antes de ler o arquivo; altere o prefixo nas configurações deles, se houver. O trecho completo está na [página de aplicação](/enforce/#ai-coding-agents).
+O trecho completo está na [página de aplicação](/enforce/#ai-coding-agents).
 
 ### Como devo lidar com branches de longa duração como `develop` ou `staging`?
 
